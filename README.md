@@ -258,6 +258,7 @@
 - [Bwee](https://bwee.app) — custom tools and dashboards that live alongside the terminal. Persistent sessions and task management. macOS
 - [JAT](https://github.com/joewinke/jat) — Local web IDE dashboard to supervise 20+ agents with live sessions, task management, editor, and automation triggers
 - [Relay protocol is open source](https://github.com/bertshim/termlink-relay) — Remote access and session management for Claude Code - from any browser or phone, without SSH, VPN, or open ports. Open-source subset of TermLink (getterm.link) *(Apache-2.0, drives Claude Code)*
+- [megaworking](https://github.com/wxy133/mega-working) — Local session handoff tool that turns a selected Codex, Claude Code, or OpenCode session into a bounded handoff for a fresh session in the original project folder.
 
 ## Web Dashboards & Control Planes
 
