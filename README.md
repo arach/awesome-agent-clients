@@ -34,6 +34,8 @@
 
 *Native desktop apps and workspaces that run, supervise, and review coding agents — usually many sessions in parallel.*
 
+- [Watchman](https://github.com/incordai/Watchman) — Local-first AI engineering workspace with persistent project memory, cross-provider agent orchestration, coding guards, independent auditing and automated verification.
+
 - [Orca](https://www.onorca.dev/) — Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime *(★ 78.8k, MIT)*
 - [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) — OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering *(★ 69.5k)*
 - [AionUi](https://github.com/iOfficeAI/AionUi) — Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent · Customize your assistants · Team them up｜Star if you… *(★ 33.1k, Apache-2.0, drives Claude Code, Codex, Hermes, OpenClaw, OpenCode)*
