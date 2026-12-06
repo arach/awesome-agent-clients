@@ -141,6 +141,7 @@
 - [Valo](https://getvalo.dev/) — Closed-source desktop workspace that runs Claude Code, Codex, Gemini, Cursor and GLM side by side on Windows, macOS and Linux.
 - [mux](https://mux.coder.com/) — Coder's desktop/browser app that runs many agents in parallel via Local/Worktree/SSH runtimes, but drives its own agent loop rather than orchestrating…
 - [Jackalope](https://github.com/Jackalope-Dev/jackalope) — Desktop workspace that runs Codex, Claude Code, Gemini CLI, OpenCode and other agents side by side, each task in its own git worktree, with one review view for diffs, checks and merges
+- [Molly](https://trymollyai.com) — macOS desktop app that runs Codex, Claude, Cursor and other coding agents side by side, each chat in its own Git worktree, with per-chat approval modes, diff review and pull-request merge
 
 ## Terminal Multiplexers & Session Managers
 
