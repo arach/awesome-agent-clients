@@ -409,6 +409,7 @@
 - [Telegram Agent](https://github.com/bugraskl/telegram-agent) — Resume saved Codex and Claude Code sessions on Windows from a private Telegram chat with session history and per-task confirmation.
 - [Conduit Bridge](https://github.com/CommsConnectgmbh/conduit-bridge) — Runs Claude Code and Codex on your own computer for remote use through the Conduit app, with end-to-end encryption and optional local speech (open bridge; proprietary app and cloud).
 - [Pontia](https://github.com/anthod0/pontia) — Open-source remote control for Claude Code, Codex, Grok Build, Kiro, Antigravity, Pi, and ACP agents running on your own devices, featuring a Lead Bot that coordinates Helpers via Agent Profiles, end-to-end encryption, and self-hosted browser access from desktop or mobile
+- [Muxflow](https://github.com/gal064/muxflow) — Remote-first tmux IDE for Claude Code, Codex and pi that keeps sessions on local and SSH hosts and sends desktop and Android notifications when an agent needs input.
 
 ## IDE & Editor Integrations
 
