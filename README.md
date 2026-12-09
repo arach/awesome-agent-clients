@@ -142,6 +142,7 @@
 - [mux](https://mux.coder.com/) — Coder's desktop/browser app that runs many agents in parallel via Local/Worktree/SSH runtimes, but drives its own agent loop rather than orchestrating…
 - [Jackalope](https://github.com/Jackalope-Dev/jackalope) — Desktop workspace that runs Codex, Claude Code, Gemini CLI, OpenCode and other agents side by side, each task in its own git worktree, with one review view for diffs, checks and merges
 - [Molly](https://trymollyai.com) — macOS desktop app that runs Codex, Claude, Cursor and other coding agents side by side, each chat in its own Git worktree, with per-chat approval modes, diff review and pull-request merge
+- [WorkStep](https://github.com/xzregg/workstep) — Desktop workspace that runs Codex and Claude Code in reusable development workflows and passes artifacts between implementation and review steps
 
 ## Terminal Multiplexers & Session Managers
 
@@ -410,6 +411,8 @@
 - [Telegram Agent](https://github.com/bugraskl/telegram-agent) — Resume saved Codex and Claude Code sessions on Windows from a private Telegram chat with session history and per-task confirmation.
 - [Conduit Bridge](https://github.com/CommsConnectgmbh/conduit-bridge) — Runs Claude Code and Codex on your own computer for remote use through the Conduit app, with end-to-end encryption and optional local speech (open bridge; proprietary app and cloud).
 - [Pontia](https://github.com/anthod0/pontia) — Open-source remote control for Claude Code, Codex, Grok Build, Kiro, Antigravity, Pi, and ACP agents running on your own devices, featuring a Lead Bot that coordinates Helpers via Agent Profiles, end-to-end encryption, and self-hosted browser access from desktop or mobile
+- [Muxflow](https://github.com/gal064/muxflow) — Remote-first tmux IDE for Claude Code, Codex and pi that keeps sessions on local and SSH hosts and sends desktop and Android notifications when an agent needs input.
+- [Super Agent](https://super-agent.team/) — Always-on agent that runs Claude Code or Codex across all your computers from the web, a phone, WeChat or Telegram, reporting back when work is done and asking only for approvals of file edits and commands
 
 ## IDE & Editor Integrations
 
@@ -521,11 +524,13 @@
 - [HolyCode](https://github.com/CoderLuii/HolyCode) — AI coding workstation: OpenCode + Claude subscription support + 30+ tools + headless browser + multi-agent orchestration *(★ 63, MIT, drives OpenCode)*
 - [cleancode](https://github.com/chen-985211/cleancode) — Bring Claude Code, Codex, and your favorite CLI agents into one visual workspace. Run agents in parallel and build executable workflows in isolated Git… *(★ 62, MIT, drives Claude Code, Codex)*
 - [5dive](https://github.com/5dive-ai/5dive) — Run a company of AI agents on a server you own. Spin up named agents (claude, codex, pi…), put them on an org chart with a shared backlog, let them hand off… *(★ 61, MIT, drives Antigravity, Claude Code, Codex, Grok, OpenCode, Pi)*
+- [ProPR](https://github.com/integry/propr) — Self-hosted GitHub task runner that turns labeled issues into reviewable pull requests, running Claude Code, Codex, OpenCode, and Mistral Vibe in parallel with a Docker container and Git worktree per task.
 - [Agon](https://github.com/AutoResearch-Factory/Agon) — Claude Code plugin for autonomous AI research — multi-agent loops take a bare topic all the way to running experiments, with no human-written experimental code *(★ 50, MIT, drives Claude Code)*
 - [shire](https://github.com/victor36max/shire) — Where agents live, and flourish. 🌿 *(★ 40, MIT, drives Claude Code, OpenCode, Pi)* 💤 dormant
 - [corellis](https://github.com/CorellisOrg/Corellis) — Scale OpenClaw from one AI assistant to a coordinated fleet — shared knowledge, collective memory, distributed goals *(★ 30, MIT, drives OpenClaw)* 💤 dormant
 - [Kolega Code](https://github.com/kolega-ai/kolega-code) — Agentic coding in the terminal: the model writes its own multi-agent workflows (Gigacode). Provider-agnostic, local-first, 15+ model providers, MCP support *(★ 21)*
 - [CLAII](https://github.com/agencyswarm/CLAII) — CLAII = CLI AI Agent for coding. CLAII is a terminal-native AI pair-programmer with multi-agent orchestration, MCP toolchains, and context-aware,… *(★ 6)* 💤 dormant
+- [MutuCode](https://github.com/NeoHotaru/mutucode) — Local visual DAG workbench that orchestrates 17 coding CLIs and APIs with single-node multi-model council debate, mid-run steering, auto-cascade pipelines, and per-node Git worktrees
 
 ## Agent Loops & Autonomous Runs
 
@@ -710,6 +715,7 @@
 - [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor) — Web dashboard for OpenClaw AI agents that reads local session data to show token usage, session history, and 7-day trends *(drives OpenClaw)*
 
 - [ReLimit: Monitor](https://apps.apple.com/us/app/relimit-monitor/id6834602625) — macOS app that shows remaining Codex quota and reset times across saved accounts in a dashboard and floating window.
+- [Radar Ultra](https://radarultra.com) — Public history of usage-limit resets for Codex, Claude and Antigravity, with reset frequency stats, source links and alerts
 
 ## Companions, Notifications & Statusline
 
@@ -819,6 +825,8 @@
 - [Citadel](https://github.com/SethGammon/Citadel) — The operating layer for Claude Code + OpenAI Codex: persistent project memory, intent routing, safety hooks, cost telemetry, and parallel agent fleets *(★ 923, MIT, drives Claude Code, Codex)*
 - [LazyMind](https://github.com/LazyAGI/LazyMind) — Open-source AI Skill Runtime that connects Codex and other coding agents to observable, stateful workflows with review checkpoints, retry and rewind controls, and editable artifacts
 - [TreeHarbor](https://github.com/ArtAndrew/TreeHarbor) — A self-hosted service that gives parallel coding agents workspaces at a pinned Git commit, keeps submitted changes after workspace cleanup, and can publish each proposal as a GitHub draft PR
+- [Duya](https://github.com/lava-chen/duya) — Local-first agent runtime with a Rust microkernel for durable, capability-scoped actors, an open Harness SDK, and a terminal coding agent
+
 
 ## Coordination, Messaging & Protocols
 
