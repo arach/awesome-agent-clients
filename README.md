@@ -529,6 +529,7 @@
 - [corellis](https://github.com/CorellisOrg/Corellis) — Scale OpenClaw from one AI assistant to a coordinated fleet — shared knowledge, collective memory, distributed goals *(★ 30, MIT, drives OpenClaw)* 💤 dormant
 - [Kolega Code](https://github.com/kolega-ai/kolega-code) — Agentic coding in the terminal: the model writes its own multi-agent workflows (Gigacode). Provider-agnostic, local-first, 15+ model providers, MCP support *(★ 21)*
 - [CLAII](https://github.com/agencyswarm/CLAII) — CLAII = CLI AI Agent for coding. CLAII is a terminal-native AI pair-programmer with multi-agent orchestration, MCP toolchains, and context-aware,… *(★ 6)* 💤 dormant
+- [MutuCode](https://github.com/NeoHotaru/mutucode) — Local visual DAG workbench that orchestrates 17 coding CLIs and APIs with single-node multi-model council debate, mid-run steering, auto-cascade pipelines, and per-node Git worktrees
 
 ## Agent Loops & Autonomous Runs
 
