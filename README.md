@@ -410,6 +410,7 @@
 - [Conduit Bridge](https://github.com/CommsConnectgmbh/conduit-bridge) — Runs Claude Code and Codex on your own computer for remote use through the Conduit app, with end-to-end encryption and optional local speech (open bridge; proprietary app and cloud).
 - [Pontia](https://github.com/anthod0/pontia) — Open-source remote control for Claude Code, Codex, Grok Build, Kiro, Antigravity, Pi, and ACP agents running on your own devices, featuring a Lead Bot that coordinates Helpers via Agent Profiles, end-to-end encryption, and self-hosted browser access from desktop or mobile
 - [Muxflow](https://github.com/gal064/muxflow) — Remote-first tmux IDE for Claude Code, Codex and pi that keeps sessions on local and SSH hosts and sends desktop and Android notifications when an agent needs input.
+- [Super Agent](https://super-agent.team/) — Always-on agent that runs Claude Code or Codex across all your computers from the web, a phone, WeChat or Telegram, reporting back when work is done and asking only for approvals of file edits and commands
 
 ## IDE & Editor Integrations
 
@@ -521,6 +522,7 @@
 - [HolyCode](https://github.com/CoderLuii/HolyCode) — AI coding workstation: OpenCode + Claude subscription support + 30+ tools + headless browser + multi-agent orchestration *(★ 63, MIT, drives OpenCode)*
 - [cleancode](https://github.com/chen-985211/cleancode) — Bring Claude Code, Codex, and your favorite CLI agents into one visual workspace. Run agents in parallel and build executable workflows in isolated Git… *(★ 62, MIT, drives Claude Code, Codex)*
 - [5dive](https://github.com/5dive-ai/5dive) — Run a company of AI agents on a server you own. Spin up named agents (claude, codex, pi…), put them on an org chart with a shared backlog, let them hand off… *(★ 61, MIT, drives Antigravity, Claude Code, Codex, Grok, OpenCode, Pi)*
+- [ProPR](https://github.com/integry/propr) — Self-hosted GitHub task runner that turns labeled issues into reviewable pull requests, running Claude Code, Codex, OpenCode, and Mistral Vibe in parallel with a Docker container and Git worktree per task.
 - [Agon](https://github.com/AutoResearch-Factory/Agon) — Claude Code plugin for autonomous AI research — multi-agent loops take a bare topic all the way to running experiments, with no human-written experimental code *(★ 50, MIT, drives Claude Code)*
 - [shire](https://github.com/victor36max/shire) — Where agents live, and flourish. 🌿 *(★ 40, MIT, drives Claude Code, OpenCode, Pi)* 💤 dormant
 - [corellis](https://github.com/CorellisOrg/Corellis) — Scale OpenClaw from one AI assistant to a coordinated fleet — shared knowledge, collective memory, distributed goals *(★ 30, MIT, drives OpenClaw)* 💤 dormant
