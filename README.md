@@ -143,6 +143,7 @@
 - [Valo](https://getvalo.dev/) — Closed-source desktop workspace that runs Claude Code, Codex, Gemini, Cursor and GLM side by side on Windows, macOS and Linux.
 - [mux](https://mux.coder.com/) — Coder's desktop/browser app that runs many agents in parallel via Local/Worktree/SSH runtimes, but drives its own agent loop rather than orchestrating…
 - [Jackalope](https://github.com/Jackalope-Dev/jackalope) — Desktop workspace that runs Codex, Claude Code, Gemini CLI, OpenCode and other agents side by side, each task in its own git worktree, with one review view for diffs, checks and merges
+- [Pararepo](https://github.com/porcelaintech/pararepo) — Apple Silicon Mac workbench that gives coding agents separate Git worktrees and shows which verified changes reach the shared branch
 - [Termexo](https://github.com/gemron/Termexo) — Local desktop workbench for running coding agents in real terminals, monitoring activity, resuming sessions, and operating terminals through MCP.
 - [Mixdog](https://github.com/tribgames/mixdog) — Open-source desktop coding-agent workbench with a Rust core where a lead model plans and subagents handle search, edits, and review across multiple providers, plus Antigravity via ACP, with an integrated editor, terminals, Git, and code graph
 - [WorkStep](https://github.com/xzregg/workstep) — Desktop workspace that runs Codex and Claude Code in reusable development workflows and passes artifacts between implementation and review steps
