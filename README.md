@@ -717,6 +717,7 @@
 - [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor) — Web dashboard for OpenClaw AI agents that reads local session data to show token usage, session history, and 7-day trends *(drives OpenClaw)*
 
 - [ReLimit: Monitor](https://apps.apple.com/us/app/relimit-monitor/id6834602625) — macOS app that shows remaining Codex quota and reset times across saved accounts in a dashboard and floating window.
+- [Codex Quota Overlay](https://github.com/cpys/codex-quota-overlay) — Windows desktop companion for OpenAI Codex Desktop that displays remaining quota and reset times beside the conversation title, with reset credits when available.
 - [Radar Ultra](https://radarultra.com) — Public history of usage-limit resets for Codex, Claude and Antigravity, with reset frequency stats, source links and alerts
 
 ## Companions, Notifications & Statusline
