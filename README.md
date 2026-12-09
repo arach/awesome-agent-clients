@@ -142,6 +142,7 @@
 - [Conductor](https://www.conductor.build/) — macOS app (Melty Labs) running agents in parallel, each in an isolated workspace with branch, terminal, and diff
 - [Valo](https://getvalo.dev/) — Closed-source desktop workspace that runs Claude Code, Codex, Gemini, Cursor and GLM side by side on Windows, macOS and Linux.
 - [mux](https://mux.coder.com/) — Coder's desktop/browser app that runs many agents in parallel via Local/Worktree/SSH runtimes, but drives its own agent loop rather than orchestrating…
+- [ADing](https://github.com/politeness/ading_public) — macOS chat app where Claude Code, Codex, Qoder and other coding agents work in one-on-one and group chats with you, discuss tasks and review each other's work, with an iPhone app to follow and direct sessions remotely.
 - [Jackalope](https://github.com/Jackalope-Dev/jackalope) — Desktop workspace that runs Codex, Claude Code, Gemini CLI, OpenCode and other agents side by side, each task in its own git worktree, with one review view for diffs, checks and merges
 - [Pararepo](https://github.com/porcelaintech/pararepo) — Apple Silicon Mac workbench that gives coding agents separate Git worktrees and shows which verified changes reach the shared branch
 - [Termexo](https://github.com/gemron/Termexo) — Local desktop workbench for running coding agents in real terminals, monitoring activity, resuming sessions, and operating terminals through MCP.
