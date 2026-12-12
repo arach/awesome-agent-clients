@@ -421,6 +421,7 @@
 - [Mobile SSH](https://mobile-ssh.github.io/) — Android and iOS (TestFlight beta) SSH client for interacting with remote Claude Code and Codex sessions, with multiplexer controls and an Android conversation view
 - [Muxflow](https://github.com/gal064/muxflow) — Remote-first tmux IDE for Claude Code, Codex and pi that keeps sessions on local and SSH hosts and sends desktop and Android notifications when an agent needs input.
 - [Super Agent](https://super-agent.team/) — Always-on agent that runs Claude Code or Codex across all your computers from the web, a phone, WeChat or Telegram, reporting back when work is done and asking only for approvals of file edits and commands
+- [Farcall](https://farcall.app/) — Android app with a background service for macOS, Windows and Linux that runs Claude Code, Codex and OpenCode sessions on your own computer, so you can chat with them, approve their commands and move a VS Code or JetBrains chat to your phone and back.
 
 ## IDE & Editor Integrations
 
