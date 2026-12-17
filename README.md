@@ -150,6 +150,7 @@
 - [Mixdog](https://github.com/tribgames/mixdog) — Open-source desktop coding-agent workbench with a Rust core where a lead model plans and subagents handle search, edits, and review across multiple providers, plus Antigravity via ACP, with an integrated editor, terminals, Git, and code graph
 - [WorkStep](https://github.com/xzregg/workstep) — Desktop workspace that runs Codex and Claude Code in reusable development workflows and passes artifacts between implementation and review steps
 - [Shabash](https://shaba.sh/) — macOS app that tracks the Claude Code, Codex and Cursor chats you already run, waiting ones first, with a checklist per task and a warning when a teammate's agent changes the same files
+- [Piⁿ](https://github.com/zhexusun10/Pi-n) — Local-first desktop workbench that puts diffs and a terminal beside a Pi session and can run several Pi agents in parallel on a task graph.
 
 ## Terminal Multiplexers & Session Managers
 
