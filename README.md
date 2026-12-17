@@ -335,6 +335,7 @@
 - [Droid](https://github.com/Factory-AI/factory) — Factory - Agent-Native Software Development *(★ 31, drives Factory Droid)*
 - [Jules](https://jules.google.com) — Google's async coding agent that runs tasks in cloud VMs and opens PRs on your repos
 - [Niteshift](https://niteshift.dev) — Full-stack cloud for coding agents: bring Claude Code, Codex, OpenCode, or Pi, with runtime + verification workflows and dozens of concurrent sessions… *(drives Claude Code, Codex, OpenCode, Pi)*
+- [Podway](https://podway.io) — Always-on cloud machine that runs Claude Code or Codex, so sessions keep going when the laptop sleeps and can be steered from the Claude mobile app via Remote Control
 - [Polaris](https://plrs.sh/) — Cloud workspace for teams using Claude Code and Codex where designers can point to a spot on a design and ask the agent to change it.
 - [Replit Agent](https://replit.com/agent) — Cloud workspace where Replit's agent builds and deploys full apps from natural language
 - [Tembo](https://tembo.io) — Platform to move coding agents to the cloud: orchestrates Claude Code, Codex, Cursor, Amp, or OpenCode across repos in parallel cloud sandboxes, triggered… *(drives Amp, Claude Code, Codex, Cursor, OpenCode)*
