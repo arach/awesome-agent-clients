@@ -695,6 +695,7 @@
 - [AgentDiff](https://github.com/codeprakhar25/agentdiff) — Git-native AI code provenance: records which AI agent wrote which line, signs each attribution with ed25519, stores it in your git history. Cross-agent… *(★ 46, Apache-2.0, drives Claude Code, Codex, Copilot, Cursor, Gemini CLI, OpenCode…)*
 - [agent-trace](https://github.com/ertygiq/agent-trace) — Universal CLI for filtering and printing agent session transcripts *(★ 3, MIT)*
 - [clisweave](https://github.com/uhuntu/clisweave) —  *(MIT)*
+- [Pocket Screen](https://lp.toybird.com/en/pocket-screen/) — Keeps a read-only view of a Codex or Claude Code conversation on top of other Mac windows when you switch chats
 
 ## Usage, Cost & Quota Monitors
 
