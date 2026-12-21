@@ -739,6 +739,7 @@
 - [ReLimit: Monitor](https://apps.apple.com/us/app/relimit-monitor/id6834602625) — macOS app that shows remaining Codex quota and reset times across saved accounts in a dashboard and floating window.
 - [Codex Quota Overlay](https://github.com/cpys/codex-quota-overlay) — Windows desktop companion for OpenAI Codex Desktop that displays remaining quota and reset times beside the conversation title, with reset credits when available.
 - [Radar Ultra](https://radarultra.com) — Public history of usage-limit resets for Codex, Claude and Antigravity, with reset frequency stats, source links and alerts
+- [UsageLoop](https://github.com/benthompsondev/usageloop) — Windows and Linux desktop app that tracks Codex limits, skips scheduled requests during active windows and checks when the next window can start.
 
 ## Companions, Notifications & Statusline
 
