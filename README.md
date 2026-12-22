@@ -693,6 +693,7 @@
 - [harness](https://github.com/majiayu000/harness) — Run fleets of parallel coding agents with governance — Rust control plane for Claude Code & Codex: orchestration, policy, cross-agent review, observability *(★ 78, MIT, drives Claude Code, Codex)*
 - [ClaudeCodeExtension](https://github.com/dliedke/ClaudeCodeExtension) — Visual Studio .NET extension that provides a better interface for Claude Code, Codex, Cursor Agent, Open Code, Devin, PI, Antigravity and Reasonix.… *(★ 73, MIT, drives Antigravity, Claude Code, Codex, Cursor, Pi)*
 - [AgentDiff](https://github.com/codeprakhar25/agentdiff) — Git-native AI code provenance: records which AI agent wrote which line, signs each attribution with ed25519, stores it in your git history. Cross-agent… *(★ 46, Apache-2.0, drives Claude Code, Codex, Copilot, Cursor, Gemini CLI, OpenCode…)*
+- [ccdeck](https://github.com/BarganConstantin/ccdeck) — Local dashboard and TUI for Claude Code and Codex CLI sessions, with live tool events, a queue for sessions requiring input, integrated terminals and account usage tracking.
 - [agent-trace](https://github.com/ertygiq/agent-trace) — Universal CLI for filtering and printing agent session transcripts *(★ 3, MIT)*
 - [clisweave](https://github.com/uhuntu/clisweave) —  *(MIT)*
 
