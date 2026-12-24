@@ -928,6 +928,7 @@
 - [Project Tiny Context Harness](https://github.com/Seven128/project-tiny-context-harness) — Minimal project memory and validation harness for AI coding agents *(★ 3, MIT)*
 - [BlaBla](https://github.com/Kiborgik/blabla) — Executable project memory for coding agents — behavioral and structural contracts, minimized counterexamples, and explicit completion gates *(★ 2, MIT)*
 - [MoCode](https://github.com/wanxunyang/mocode) — Terminal coding agent with durable memory, hash-gated skill trust and a 61-task eval harness. Works with any OpenAI-compatible backend (GLM / DeepSeek /… *(★ 2, MIT, drives DeepSeek, Qwen)*
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) — Cloud memory layer shared across AI Agents such as Claude Code, Codex, Cursor, Hermes and OpenCode, through a stdio MCP server, CLI and host adapters
 
 ## Security, Policy & Review Gates
 
