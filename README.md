@@ -1050,6 +1050,7 @@
 - [agent-network](https://github.com/sleep2agi/agent-network) — 助力搭建你的数字 AI 员工军团 — 多 Agent 一行命令组网协作。Claude Code / Claude Agent SDK / Codex / Grok Build 4 runtime + 8+ 家 LLM（Anthropic / OpenAI / xAI / MiniMax / DeepSeek /… *(★ 74, Apache-2.0, drives Claude Code, Codex, DeepSeek, Grok Build, Kimi)*
 - [Hivekeep](https://github.com/MarlBurroW/hivekeep) — Hivekeep is a self-hosted platform of autonomous, persistent personal AI agents. Your AI team. At home *(★ 63, MIT)*
 - [lucinate](https://github.com/lucinate-ai/lucinate) — Terminal-native chat client for OpenClaw, Hermes, Ollama and OpenAI-compatible providers. A pure, beautiful terminal chat experience - connect to the… *(★ 11, Apache-2.0, drives Hermes, OpenClaw)*
+- [OmegaStar](https://github.com/itsfutsy/OmegaStar) — Desktop app for building Claude Code and Codex agents by describing who you'd hire and teaching them in conversation, with Claude Code needed for setup
 
 ## The Agents: CLIs & Harnesses These Clients Drive
 
