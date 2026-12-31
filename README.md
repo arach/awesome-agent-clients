@@ -816,6 +816,7 @@
 - [mobius](https://github.com/chussum/mobius) — ∞ macOS menu bar app for switching Claude Code / OpenAI Codex / Claude Desktop accounts in one click — auto-fallback when you hit usage limits, auto-return… *(★ 71, MIT, drives Claude Code, Codex)*
 - [FireConnect](https://github.com/fw-ai/fireconnect) — Use Fireworks AI models in Claude Code, Codex, Cursor, VS Code, Copilot, and other coding agents *(★ 53, Apache-2.0, drives Claude Code, Codex, Copilot, Cursor)*
 - [Kolkrabbi](https://github.com/onembyte/kolkrabbi) — Open-source AI coding agent for the terminal that works with several subscriptions in one session — your Claude Pro/Max, ChatGPT Plus/Pro (Codex) and GitHub… *(★ 1, Apache-2.0, drives Codex, Continue, Copilot)*
+- [MartLLM](https://martllm.com/?ref=agent:awesome-agent-clients) — Hosted gateway with Anthropic- and OpenAI-compatible endpoints, so Claude Code, Codex, OpenCode and Cline can run on non-Claude chat models from one prepaid key, plus an MCP server that starts video, picture, music and speech jobs
 
 ## Sandboxes & Isolated Environments
 
