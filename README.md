@@ -330,6 +330,7 @@
 
 - [CADground](https://github.com/flatlogic/cadground) — Self-hosted 3D workspace that runs Claude Code and other coding agents to inspect scans, take measurements and edit CAD geometry
 - [Wilds](https://github.com/nuance-dev/wilds) — Local 3D world for Claude Code, Codex and OpenCode sessions: each project is an island, each agent a spirit, and the one waiting for you stands up to be answered or stopped
+- [Pipyard](https://github.com/PHY041/pipyard-agents) — Free, open-source local dashboard for spotting missing replies across Claude Code and Codex sessions and choosing what to quote, with offline synthetic practice in v0.2.0 and opt-in session access on current main (keep the local link private).
 
 ## Cloud & Hosted Control Planes
 
