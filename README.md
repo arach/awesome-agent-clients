@@ -566,6 +566,7 @@
 - [Relay (yuzhang-zhong)](https://github.com/yuzhang-zhong/Relay) — Local workspace for coordinating coding agents with human approval checkpoints, versioned handoffs and selective task reruns.
 - [Software Factory](https://github.com/agentrail-co/software-factory) — Runs coding agents in separate sandboxes and shows reviewers the proposed commit alongside its offline test results.
 - [BatonLoom](https://github.com/BatonLoom/batonloom) — A local terminal app that coordinates coding agents across different CLIs and subscriptions, with task delegation, checkpoints and cross-CLI handoffs.
+- [Spool](https://github.com/ashlrai/spool) — MIT software factory that coordinates existing coding agents and compute, with verification checks and outcome tracking.
 
 ## Agent Loops & Autonomous Runs
 
