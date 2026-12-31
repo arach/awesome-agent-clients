@@ -1016,6 +1016,7 @@
 - [CodeVetter](https://github.com/Codevetter/codevetter) — Verify AI-generated code with execution evidence — deterministic, local-first verification for coding-agent changes via a macOS app, CLI, and MCP server *(★ 1, MIT)*
 - [spec](https://github.com/Archie0125/osop-spec) — OSOP v1 JSON Schema, node types, examples and RFC - Open Standard Operating Process *(★ 1, Apache-2.0)*
 - [Cloudbrowser](https://cloudbrowser.tv/) — Persistent hosted Chromium-family desktops for coding agents, with authenticated CDP connections and permission-controlled Live View
+- [vps-catalog-mcp](https://github.com/motsell/vps-catalog-mcp) — Local Go stdio MCP server exposing read-only `find_vps_plans` queries against public KVM NVMe VPS specs and 1/3/6/12-month pricing from `catalog.json` without an API key or location filter
 
 ## SDKs & Agent-Building Kits
 
