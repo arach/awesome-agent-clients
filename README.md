@@ -757,6 +757,7 @@
 - [Radar Ultra](https://radarultra.com) — Public history of usage-limit resets for Codex, Claude and Antigravity, with reset frequency stats, source links and alerts
 - [Token Island](https://github.com/Leonezz/token-island) — A macOS notch panel that reads local Claude Code, Codex and OpenCode logs to break down token usage and estimated costs by project and model.
 - [UsageLoop](https://github.com/benthompsondev/usageloop) — Windows and Linux desktop app that tracks Codex limits, skips scheduled requests during active windows and checks when the next window can start.
+- [AgentMeter](https://github.com/Kit3713/AgentMeter) — Desktop and CLI monitor that shows Claude Code and Codex plan limits alongside CPU, memory and disk writes from the tools they launch
 
 ## Companions, Notifications & Statusline
 
