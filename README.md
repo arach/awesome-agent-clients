@@ -139,6 +139,7 @@
 - [Althar](https://github.com/AltharIDE/althar) — Desktop IDE that turns requests into tasks, assigns coding agents, and routes their work through another model for review.
 - [ateam](https://github.com/clawnify/ateam) — Orchestrate a crew of AI coding agents — Claude Code, OpenCode, and Codex — each isolated in its own git worktree. Run them on your Mac or a remote box *(★ 12, drives Claude Code, Codex, OpenCode)*
 - [EvoFlux](https://github.com/evoelsewhere/evoflux) — Evoflux is an open-source, local-first workspace where AI agents build software, conduct deep research, automate browser tasks, and collaborate in parallel.… *(★ 10, Apache-2.0)*
+- [Clam](https://clam.day/) - Native Swift and Rust macOS app (Apple Silicon, macOS 15+) that runs Claude, Codex, Grok Build, Cursor, Antigravity, DeepSeek Harness, GitHub Copilot, OpenCode, and Pi in one window, with live diffs, scheduled automations, SSH multi-host switching, and free iOS, iPadOS, and Android companion apps.
 - [Conductor](https://www.conductor.build/) — macOS app (Melty Labs) running agents in parallel, each in an isolated workspace with branch, terminal, and diff
 - [Valo](https://getvalo.dev/) — Closed-source desktop workspace that runs Claude Code, Codex, Gemini, Cursor and GLM side by side on Windows, macOS and Linux.
 - [mux](https://mux.coder.com/) — Coder's desktop/browser app that runs many agents in parallel via Local/Worktree/SSH runtimes, but drives its own agent loop rather than orchestrating…
