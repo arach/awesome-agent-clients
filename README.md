@@ -156,6 +156,7 @@
 - [Caprock](https://github.com/dspv/caprock) — Open-source desktop app for macOS, Windows and Linux that runs Claude Code, Codex, OpenCode and other coding agents side by side, shows which one is waiting, and prices each session
 - [Tesseract](https://tesseract.dev/) — Free desktop workbench for macOS, Windows and Linux that runs Claude Code, Codex, Gemini CLI, OpenCode, Hermes Agent, OpenClaw and 7 more agent CLIs, one per conversation, beside an editor, a terminal and a live preview
 - [Tenslo Code](https://tenslo.com/code) — Desktop app that runs Claude Code, Codex and other coding agents side by side, each in its own git worktree, and shows which one is waiting for input. Free, closed source; macOS, Windows, Linux
+- [Lair](https://github.com/elitekid/lair) — Desktop app for Claude Code and Codex that lets you reference an earlier chat by typing `@` and selecting its title.
 
 ## Terminal Multiplexers & Session Managers
 
