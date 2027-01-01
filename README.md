@@ -444,6 +444,7 @@
 - [Kimi Code Mobile](https://github.com/huan0111/kimi-code-mobile) — Unofficial Android client for Kimi Code Desktop that groups sessions by project and lets you monitor tasks, approve requests, and continue conversations from your phone.
 - [AI Commander](https://aicommander.dev/) — Closed-source agent for macOS, Windows and Linux that lets an MCP client such as ChatGPT or Claude read Claude Code and Codex sessions on your own computers and send follow-ups
 - [Weixin Bridge MCP](https://github.com/joinwell52-AI/weixin-bridge) — Use WeChat to continue an existing Codex desktop conversation, queue follow-up instructions and retrieve files from an online PC.
+- [ttyx](https://github.com/xbsura/ttyx) — Opens tmux sessions running on a Mac in a phone browser, with read-only viewing or interactive input for CLI agents.
 
 ## IDE & Editor Integrations
 
