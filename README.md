@@ -448,6 +448,7 @@
 - [AI Commander](https://aicommander.dev/) — Closed-source agent for macOS, Windows and Linux that lets an MCP client such as ChatGPT or Claude read Claude Code and Codex sessions on your own computers and send follow-ups
 - [Weixin Bridge MCP](https://github.com/joinwell52-AI/weixin-bridge) — Use WeChat to continue an existing Codex desktop conversation, queue follow-up instructions and retrieve files from an online PC.
 - [ttyx](https://github.com/xbsura/ttyx) — Opens tmux sessions running on a Mac in a phone browser, with read-only viewing or interactive input for CLI agents.
+- [Fleet Remote](https://legitimateapps.com/fleet-remote) — iPhone and iPad app that shows the Claude Code, Codex, Antigravity and Kimi Code sessions already open in Terminal on your Mac, so you can read them, answer questions, allow or refuse commands and send messages while you're away from it
 
 ## IDE & Editor Integrations
 
