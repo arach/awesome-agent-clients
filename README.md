@@ -158,6 +158,8 @@
 - [Tenslo Code](https://tenslo.com/code) — Desktop app that runs Claude Code, Codex and other coding agents side by side, each in its own git worktree, and shows which one is waiting for input. Free, closed source; macOS, Windows, Linux
 - [Lair](https://github.com/elitekid/lair) — Desktop app for Claude Code and Codex that lets you reference an earlier chat by typing `@` and selecting its title.
 
+- [claude-kk](https://github.com/kk43994/claude-kk) — Open-source desktop setup client that installs and configures Claude Code in one click, signing in with your own Anthropic account
+
 ## Terminal Multiplexers & Session Managers
 
 *TUIs, terminal multiplexers, and session managers for driving CLI agents side by side.*
